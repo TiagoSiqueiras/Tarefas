@@ -1,2 +1,2 @@
-# Joana
-Tarefas
+# Tarefas
+Exercicios
