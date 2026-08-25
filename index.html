@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Alelli</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- 1. Envolvendo o cabeçalho no <header> -->
+    <header>
+        <!-- Requisito 8: Imagem com caminho relativo e alt descritivo -->
+        <img src="assets/images/logo.png" alt="Logotipo da loja Alelli">
+        
+        <!-- Requisito 4: h1 com o nome e p com o objetivo em uma frase -->
+        <h1>Loja Alelli</h1>
+        <p>O objetivo deste projeto é apresentar os produtos da loja Alelli e disponibilizar um canal de atendimento aos clientes.</p>
+    </header>
+
+    <!-- 1. Envolvendo o conteúdo principal em um único <main> -->
+    <main>
+
+        <!-- 2. Primeira <section> com seu h2 -->
+        <section>
+            <h2>Catálogo de Produtos</h2>
+
+            <!-- Requisito 5: ul com 3 itens -->
+            <ul>
+                <li>Camisetas</li>
+                <li>Calças</li>
+                <li>Vestidos</li>
+            </ul>
+
+            <!-- Requisito 6: table com 2 linhas e 2 colunas de dados reais -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Preço</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Camiseta Básica</td>
+                        <td>R$ 49,90</td>
+                    </tr>
+                    <tr>
+                        <td>Calça Jeans</td>
+                        <td>R$ 119,90</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- 2. Segunda <section> com seu h2 -->
+        <section>
+            <h2>Solicitar Atendimento</h2>
+
+            <!-- 3. Formulário coerente com o tema -->
+            <form action="#" method="post">
+
+                <!-- 5. Agrupamento com fieldset e legend -->
+                <fieldset>
+                    <legend>Formulário de Contato</legend>
+
+                    <!-- 3, 4 e 6. Campo 1: Texto (required + label associado via for/id) -->
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <!-- 3, 4 e 6. Campo 2: Email (required + label associado via for/id) -->
+                    <label for="email">E-mail de Contato:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <!-- 3, 4 e 6. Campo 3: Tel (pattern para DDD + número + label associado) -->
+                    <label for="telefone">Telefone (apenas números):</label>
+                    <input type="tel" id="telefone" name="telefone" pattern="[0-9]{10,11}">
+
+                    <!-- 3, 4 e 6. Campo 4: Number (min/max + label associado) -->
+                    <label for="quantidade">Quantidade de Peças Desejadas:</label>
+                    <input type="number" id="quantidade" name="quantidade" min="1" max="50">
+
+                    <!-- 7. Elemento clicável usando tag <button> -->
+                    <button type="submit">Enviar Pedido</button>
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- 1. Envolvendo o rodapé no <footer> -->
+    <footer>
+        <p>
+            <!-- 7. Elemento clicável usando tag <a> -->
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
+                Siga nosso Instagram Oficial
+            </a>
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
